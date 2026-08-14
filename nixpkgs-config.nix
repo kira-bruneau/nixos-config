@@ -11,6 +11,7 @@
       "clonehero"
       "data.zip" # vvvvvv
       "discord"
+      "discord-unwrapped"
       "mongodb-ce" # sspl license (AGPL + source of all software used in hosting must be made available)
       "sm64ex"
       "steam"
