@@ -1,4 +1,9 @@
-{ config, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
   gtk = {
@@ -14,7 +19,7 @@
       name = "Adwaita";
     };
 
-    cursorTheme = {
+    cursorTheme = lib.mkIf (config.home.pointerCursor.enable) {
       inherit (config.home.pointerCursor) package name size;
     };
 

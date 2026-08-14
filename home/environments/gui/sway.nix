@@ -102,7 +102,7 @@ in
           };
         };
 
-        seat = {
+        seat = lib.mkIf (config.home.pointerCursor.enable) {
           "*" = {
             xcursor_theme = "${config.home.pointerCursor.name} ${toString config.home.pointerCursor.size}";
           };
