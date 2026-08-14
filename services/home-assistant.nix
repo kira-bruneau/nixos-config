@@ -30,10 +30,17 @@ in
         longitude = config.location.longitude;
         unit_system = "metric";
       };
+    };
 
+    storage = {
       http = {
-        use_x_forwarded_for = true;
-        trusted_proxies = [ "127.0.0.1" ];
+        version = 1;
+        minor_version = 1;
+        data = {
+          server_port = 8123;
+          trusted_proxies = [ "127.0.0.1" ];
+          use_x_forwarded_for = true;
+        };
       };
     };
   };

@@ -79,7 +79,7 @@
           proxyPass = "http://127.0.0.1:${toString config.services.homepage-dashboard.listenPort}";
         };
         "home-assistant.jakira.space".locations."/" = {
-          proxyPass = "http://127.0.0.1:${toString config.services.home-assistant.config.http.server_port}";
+          proxyPass = "http://127.0.0.1:${toString config.services.home-assistant.storage.http.data.server_port}";
           proxyWebsockets = true;
         };
         "jellyfin.jakira.space".locations."/" = sharedSettings // {
