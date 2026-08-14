@@ -215,9 +215,8 @@
     amd_performance_level = "high";
   };
 
-  services.llama-cpp.extraFlags = [
-    "--models-preset"
-    "${pkgs.writeText "preset.ini" ''
+  services.llama-cpp.settings = {
+    models-preset = pkgs.writeText "preset.ini" ''
       version = 1
 
       [*]
@@ -239,6 +238,6 @@
       [qwen3.0-coder]
       hf = unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF
       ctx-size = 59392
-    ''}"
-  ];
+    '';
+  };
 }

@@ -46,7 +46,7 @@
       ];
     };
 
-    llama-cpp.host = "/run/llama-cpp/llama-cpp.sock";
+    llama-cpp.settings.host = "/run/llama-cpp/llama-cpp.sock";
 
     matrix-synapse.settings = {
       server_name = "jakira.space";
