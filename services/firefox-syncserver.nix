@@ -10,6 +10,7 @@
 
   services.firefox-syncserver = {
     enable = true;
+    database.type = "mysql";
     secrets = "/var/lib/private/firefox-syncserver/secrets";
     logLevel = "trace";
 
