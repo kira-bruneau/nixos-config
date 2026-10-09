@@ -44,9 +44,6 @@ in
       u.flake = inputs.nixpkgs-unstable;
     };
 
-    # Pin flake inputs as channels (for backwards compatibility with nix2 cli)
-    nixPath = lib.mapAttrsToList (name: input: "${name}=${input}") inputs;
-
     distributedBuilds = true;
 
     gc = {
@@ -69,6 +66,8 @@ in
         "flakes"
       ];
       keep-going = true;
+      # Pin flake inputs as channels (for backwards compatibility with nix2 cli)
+      nix-path = lib.mapAttrsToList (name: input: "${name}=${input}") inputs;
       secret-key-files = "/var/lib/nix/private-key";
     };
 
