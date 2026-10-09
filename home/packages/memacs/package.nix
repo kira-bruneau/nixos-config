@@ -2,8 +2,6 @@
   lib,
   emacs-pgtk,
   callPackage,
-  tree-sitter,
-  fetchFromGitHub,
   buildEnv,
   writeShellScriptBin,
 
@@ -123,20 +121,7 @@ callPackage ./wrapper.nix {
           ts.tree-sitter-json
           ts.tree-sitter-lua
           ts.tree-sitter-nix
-          (
-            assert lib.versionOlder emacs.version "31";
-            tree-sitter.buildGrammar {
-              language = "php";
-              version = "0.23.12";
-              src = fetchFromGitHub {
-                owner = "tree-sitter";
-                repo = "tree-sitter-php";
-                rev = "v0.23.12";
-                hash = "sha256-UWYKrC0mpWO86V52Phj/gYCdH586ZNdev/zhvUn4EBc=";
-              };
-              location = "php";
-            }
-          )
+          ts.tree-sitter-php
           ts.tree-sitter-phpdoc
           ts.tree-sitter-python
           ts.tree-sitter-ruby
