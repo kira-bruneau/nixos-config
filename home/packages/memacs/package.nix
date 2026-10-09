@@ -2,7 +2,6 @@
   lib,
   emacs-pgtk,
   callPackage,
-  fetchFromCodeberg,
   tree-sitter,
   fetchFromGitHub,
   buildEnv,
@@ -75,18 +74,8 @@ callPackage ./wrapper.nix {
       epkgs.apheleia
       epkgs.async
       epkgs.avy
+      epkgs.ben
       epkgs.buffer-move
-      (
-        assert lib.versionOlder emacs.version "31";
-        epkgs.ben.overrideAttrs (attrs: {
-          src = fetchFromCodeberg {
-            owner = "pastor";
-            repo = "ben.el";
-            rev = "v0.12.13";
-            hash = "sha256-hgLmP0e0Gr0y6jLBWyHFf654fBeQqoP9ZVyJAWgQ+uc=";
-          };
-        })
-      )
       epkgs.consult
       epkgs.doom-themes
       epkgs.drag-stuff
