@@ -90,7 +90,7 @@ callPackage ./wrapper.nix {
       epkgs.marginalia
       epkgs.nameless
       epkgs.nix-ts-mode
-      epkgs.nu-mode
+      epkgs.nu-ts-mode
       epkgs.orderless
       epkgs.page-break-lines
       epkgs.powerline
@@ -121,6 +121,7 @@ callPackage ./wrapper.nix {
           ts.tree-sitter-json
           ts.tree-sitter-lua
           ts.tree-sitter-nix
+          ts.tree-sitter-nu
           ts.tree-sitter-php
           ts.tree-sitter-phpdoc
           ts.tree-sitter-python
