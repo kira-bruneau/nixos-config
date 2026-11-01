@@ -9,7 +9,6 @@
   # Quiet boot
   # FIXME: This still shows fsck messages & NixOS messages from stage-1-init.sh & stage-2-init.sh scripts
   boot = {
-    initrd.verbose = false;
     consoleLogLevel = 3;
     kernelParams = [
       "quiet"
