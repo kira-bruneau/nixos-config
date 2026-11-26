@@ -216,12 +216,29 @@
   };
 
   services.llama-cpp.extraFlags = [
-    "--main-gpu"
-    "1"
-    "--split-mode"
-    "none"
-    "--gpu-layers"
-    "all"
-    "--no-models-autoload"
+    "--models-preset"
+    "${pkgs.writeText "preset.ini" ''
+      version = 1
+
+      [*]
+      gpu-layers = all
+      split-mode = none
+      main-gpu = 1
+
+      [qwen3.8-pi]
+      hf = netprojects/Qwen3.8-27B-pi-adapted-GGUF
+      jinja = true
+      chat-template-kwargs = {"enable_thinking":false}
+      ctx-size = 115456
+      load-on-startup = true
+
+      [qwen3.8]
+      hf = unsloth/Qwen3.8-27B-GGUF
+      ctx-size = 119040
+
+      [qwen3.0-coder]
+      hf = unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF
+      ctx-size = 59392
+    ''}"
   ];
 }
