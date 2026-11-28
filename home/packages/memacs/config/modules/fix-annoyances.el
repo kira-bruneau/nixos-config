@@ -23,9 +23,8 @@
 ;; Don't prompt to follow git symlink
 (setopt vc-follow-symlinks t)
 
-;; Disable bidirectional reordering to improve performance of file with long lines
-(setq bidi-inhibit-bpa t)
-(setq-default bidi-paragraph-direction 'left-to-right)
+;; Avoid performance issues in files with very long lines
+(global-so-long-mode t)
 
 ;; Write auxiliary files somewhere else
 ;; https://www.gnu.org/software/emacs/manual/html_node/efaq/Not-writing-files-to-the-current-directory.html
