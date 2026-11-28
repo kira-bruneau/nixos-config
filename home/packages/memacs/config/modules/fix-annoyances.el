@@ -69,7 +69,6 @@ unbuffer. This dramatically improves process output performance."
       (apply fn args)))
 
   (advice-add 'shell-command :around #'with-external-pty-processing)
-  (advice-add 'shell-command-on-region :around #'with-external-pty-processing)
   (advice-add 'compilation-start :around #'with-external-pty-processing))
 
 ;; Add prompt indicator to `completing-read-multiple'.
