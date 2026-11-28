@@ -30,6 +30,7 @@
 
       # Utils
       libnotify
+      moonlight-qt
       xdg-utils
     ];
 
