@@ -271,7 +271,6 @@ callPackage ./wrapper.nix {
       vscode-langservers-extracted
       wgsl-analyzer
       yaml-language-server
-      yarn
     ];
   };
 
