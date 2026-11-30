@@ -1,5 +1,5 @@
 (use-package js
-  :mode (("\\.js\\'" . js-ts-mode)
+  :mode (("\\.[mc]?js\\'" . js-ts-mode)
          ("\\.jsx\\'" . js-ts-mode))
   :interpreter (("node" . js-ts-mode)
                 ("zx" . js-ts-mode))
@@ -31,6 +31,6 @@
     (add-to-list 'restclient-content-type-modes '("application/js" . js-ts-mode))))
 
 (use-package typescript-ts-mode
-  :mode ("\\.ts\\'"
+  :mode ("\\.[mc]?ts\\'"
          ("\\.tsx\\'" . tsx-ts-mode))
   :hook (tsx-ts-mode . sgml-electric-tag-pair-mode))
