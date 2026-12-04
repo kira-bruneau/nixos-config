@@ -188,9 +188,9 @@
                   nix =
                     (import ./environments/lix.nix (
                       {
-                        inherit (final) inputs;
+                        inherit (final) inputs pkgs;
                         config = { };
-                        inherit (final.nixpkgs) lib;
+                        inherit (final.inputs.nixpkgs) lib;
                       }
                       // final.args
                     )).nix.package;
