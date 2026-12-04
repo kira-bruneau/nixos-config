@@ -2,7 +2,6 @@
   config,
   lib,
   pkgs,
-  pkgsUnstable,
   pkgsCustom,
   ...
 }:
@@ -259,7 +258,7 @@ in
 
     wireplumber = {
       on-click = "${pkgs.pavucontrol}/bin/pavucontrol";
-      on-click-right = "${pkgsUnstable.helvum}/bin/helvum";
+      on-click-right = "${pkgs.helvum}/bin/helvum";
     };
   };
 
@@ -268,7 +267,7 @@ in
     baobab
     bustle
     d-spy
-    pkgsUnstable.helvum
+    helvum
     pavucontrol
     resources
     wl-mirror

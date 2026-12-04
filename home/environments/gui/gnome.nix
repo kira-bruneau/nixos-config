@@ -31,7 +31,7 @@
       bustle
       d-spy
       gnome-disk-utility
-      pkgsUnstable.helvum
+      helvum
       resources
 
       # Media & Documents
