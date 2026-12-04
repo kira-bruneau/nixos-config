@@ -2,12 +2,13 @@
   inputs,
   config,
   lib,
-  pkgsUnstable,
+  pkgs,
   ...
 }:
 
 let
-  lixPackageSets = pkgsUnstable.lixPackageSets.lix_2_96;
+  lixPackages = pkgs.lixPackageSets.lix_2_96;
+  lix = lixPackages.lix;
 in
 {
   system.nixos.label = builtins.concatStringsSep "-" (
@@ -26,17 +27,16 @@ in
 
   nixpkgs.overlays = [
     (final: prev: {
-      inherit (lixPackageSets)
-        nixpkgs-review
-        nix-eval-jobs
-        nix-fast-build
-        colmena
-        ;
+      nixpkgs-review = prev.nixpkgs-review.override {
+        nix = lix;
+      };
+
+      nix-eval-jobs = lixPackages.nix-eval-jobs;
     })
   ];
 
   nix = {
-    package = lixPackageSets.lix;
+    package = lix;
 
     # Pin flake inputs to the registry
     registry = (builtins.mapAttrs (_name: input: { flake = input; }) inputs) // {
