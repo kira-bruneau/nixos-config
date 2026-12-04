@@ -62,7 +62,6 @@
   vscode-langservers-extracted,
   wgsl-analyzer,
   yaml-language-server,
-  yarn,
 }:
 
 let
