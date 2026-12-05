@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package orderless
   :custom
   (completion-ignored-extensions nil)

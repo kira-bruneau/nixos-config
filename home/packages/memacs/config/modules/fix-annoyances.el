@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Simplify all yes/no to y/n
 (defalias 'yes-or-no-p 'y-or-n-p)
 

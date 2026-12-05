@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package bind-key
   :hook (after-init . (lambda ()
                         ;; Ensure override-global-map takes priority over other emulation mode map alists

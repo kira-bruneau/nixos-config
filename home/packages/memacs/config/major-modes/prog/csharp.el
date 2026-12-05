@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package csharp-mode
   :mode ("\\.cs\\'" . csharp-ts-mode)
   :init

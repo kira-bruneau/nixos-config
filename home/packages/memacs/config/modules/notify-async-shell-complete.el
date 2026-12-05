@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'notifications)
 
 (defun notify-async-shell-complete (process signal)

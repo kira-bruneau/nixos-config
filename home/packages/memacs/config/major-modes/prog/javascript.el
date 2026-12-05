@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package js
   :mode (("\\.[mc]?js\\'" . js-ts-mode)
          ("\\.jsx\\'" . js-ts-mode))

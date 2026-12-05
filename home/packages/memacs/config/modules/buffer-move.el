@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package buffer-move
   ;; Vim-like + colemak layout
   :bind* (("C-M-S-h" . buf-move-left)

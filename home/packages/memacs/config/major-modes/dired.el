@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package dired
   :bind (:map dired-mode-map
               ("I" . image-dired-default-directory))

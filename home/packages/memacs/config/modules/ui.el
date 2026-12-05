@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; GUI cleanup
 (scroll-bar-mode 0)
 (menu-bar-mode 0)

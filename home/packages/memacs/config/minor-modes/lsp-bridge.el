@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package lsp-bridge
   :if (package-installed-p 'lsp-bridge)
   :commands (lsp-bridge-find-def

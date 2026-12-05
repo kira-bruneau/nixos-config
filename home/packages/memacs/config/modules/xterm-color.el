@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package xterm-color
   :init
   ;; Comint

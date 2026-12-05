@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (let ((inhibit-message t)
       (gc-cons-threshold most-positive-fixnum))
   ;; Define setup files to load

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package ediff
   :hook ((ediff-before-setup . my-store-pre-ediff-winconfig)
          (ediff-quit . my-restore-pre-ediff-winconfig))

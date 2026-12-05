@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package evil :demand
   :init
   (defvar evil-key-rotation

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package dockerfile-ts-mode
   :mode "[/\\]\\(?:Containerfile\\|Dockerfile\\)\\(?:\\.[^/\\]*\\)?\\'"
   :init

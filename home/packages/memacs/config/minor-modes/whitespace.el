@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package whitespace
   :hook diff-mode
   :custom

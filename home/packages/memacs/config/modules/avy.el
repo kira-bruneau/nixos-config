@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package avy :demand
   :bind* (("C-:" . avy-goto-char)
           ("C-'" . avy-goto-char-2)

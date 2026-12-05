@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package json-ts-mode
   :mode "\\(\\.\\(jsonl?\\|mcmeta\\)\\|/\\(flake.lock\\|composer.lock\\)\\)\\'"
   :magic-fallback ("{" "\\[")

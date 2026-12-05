@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'xdg)
 
 (defvar user-emacs-config-directory user-emacs-directory)

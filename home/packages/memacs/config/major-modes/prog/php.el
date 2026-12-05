@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package php-ts-mode
   :mode ("\\.\\(?:php[s345]?\\|phtml\\)\\'"
          "\\.\\(?:php\\|inc\\|stub\\)\\'"

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package magit
   :bind* (("<f8>" . magit-file-dispatch)
           :map magit-mode-map

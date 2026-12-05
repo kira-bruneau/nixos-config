@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package elisp-mode
   :bind (:map emacs-lisp-mode-map
               ("C-c e" . fc-eval-and-replace))
