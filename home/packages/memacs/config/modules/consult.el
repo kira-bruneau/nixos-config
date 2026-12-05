@@ -44,6 +44,8 @@
   (setopt consult-ripgrep-args (concat consult-ripgrep-args " --hidden --glob !.git --follow --no-messages"))
   (setopt consult-fd-args (append consult-fd-args '("--hidden" "--exclude" ".git" "--follow")))
 
+  (defvar in-consult-read-p nil)
+
   (defun completing-read-with-preview (prompt collection
                                               &optional
                                               predicate require-match
