@@ -59,13 +59,6 @@
   # Enable CUPS to print documents
   services.printing.enable = true;
 
-  # Reduce priority of nix daemon on desktop systems so the system is
-  # still usable while a nix build is running
-  nix = {
-    daemonCPUSchedPolicy = "idle";
-    daemonIOSchedClass = "idle";
-  };
-
   # Enable polkit
   security.polkit.enable = true;
   systemd.user.services.polkit-gnome-authentication-agent-1 = {
