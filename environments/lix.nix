@@ -27,11 +27,31 @@ in
 
   nixpkgs.overlays = [
     (final: prev: {
+      comma = prev.comma.override {
+        nix = lix;
+      };
+
+      disko = prev.disko.override {
+        nix = lix;
+      };
+
       nixpkgs-review = prev.nixpkgs-review.override {
         nix = lix;
       };
 
+      nix-direnv = prev.nix-direnv.override {
+        nix = lix;
+      };
+
       nix-eval-jobs = lixPackages.nix-eval-jobs;
+
+      nix-init = prev.nix-init.override {
+        nix = lix;
+      };
+
+      nurl = prev.nurl.override {
+        nix = lix;
+      };
     })
   ];
 

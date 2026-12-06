@@ -108,7 +108,6 @@
                   inherit ((self.legacyPackages.${system}.scope.overrideScope (final: prev: args)).args)
                     pkgsUnstable
                     pkgsCustom
-                    pkgsDisko
                     pkgsNixIndexDatabase
                     pkgsKiraNur
                     pkgsNixMinecraft
@@ -207,8 +206,6 @@
 
               directory = ./home/packages;
             };
-
-            pkgsDisko = final.inputs.disko.packages.${system};
 
             pkgsNixIndexDatabase = final.inputs.nix-index-database.packages.${system};
 

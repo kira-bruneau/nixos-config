@@ -1,7 +1,6 @@
 {
   inputs,
   pkgs,
-  pkgsDisko,
   ...
 }:
 
@@ -16,8 +15,8 @@
   ];
 
   environment.systemPackages = with pkgs; [
+    disko
     pciutils
-    pkgsDisko.default
     smartmontools
   ];
 }
