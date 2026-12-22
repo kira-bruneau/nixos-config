@@ -55,13 +55,6 @@
     };
 
     jovian.url = "github:Jovian-Experiments/Jovian-NixOS";
-
-    nix-minecraft = {
-      url = "github:Infinidoge/nix-minecraft";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-      };
-    };
   };
 
   outputs =
@@ -110,7 +103,6 @@
                     pkgsCustom
                     pkgsNixIndexDatabase
                     pkgsKiraNur
-                    pkgsNixMinecraft
                     ;
                 };
               in
@@ -210,8 +202,6 @@
             pkgsNixIndexDatabase = final.inputs.nix-index-database.packages.${system};
 
             pkgsKiraNur = final.inputs.kira-nur.packages.${system};
-
-            pkgsNixMinecraft = final.inputs.nix-minecraft.legacyPackages.${system};
           };
         });
 
