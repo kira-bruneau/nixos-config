@@ -29,7 +29,7 @@ in
         ln -s ${mario64Rom} ./baserom.us.z64
       '';
     }))
-    ukmm
+    pkgsKiraNur.ukmm
     vvvvvv
 
     # Emulators
