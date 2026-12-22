@@ -99,8 +99,6 @@
     };
   };
 
-  programs.captive-browser.interface = "wlo1";
-
   systemd.user.services.cec-sync.environment.WAYLAND_DISPLAY = "gamescope-0";
 
   # Wakehook is redundant when using cec-sync

@@ -134,8 +134,6 @@
     output "Technical Concepts Ltd 65S535CA Unknown" scale 2 pos 0 0
   '';
 
-  programs.captive-browser.interface = "wlan0";
-
   # WirePlumber device configuration
   services.pipewire.wireplumber.extraConfig = {
     alsa = {
